@@ -13,7 +13,7 @@ class bcgeneratestaticcacheInfo
     public static function info()
     {
         return array( 'Name' => "<a href='https://github.com/brookinsconsulting/bcgeneratestaticcache'>BC Generate Static Cache</a>",
-                      'Version' => "0.7.5",
+                      'Version' => "0.7.6",
                       'Copyright' => "Copyright (C) 1999 - 2023 <a href='http://brookinsconsulting.com' title='Brookins Consulting'>Brookins Consulting</a>",
                       'License' => "GNU General Public License v2.0",
                       'info_url' => "https://github.com/brookinsconsulting/bcgeneratestaticcache"
